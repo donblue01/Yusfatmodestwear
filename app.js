@@ -196,7 +196,7 @@
   }
 
   function copyText(text, label) {
-    if (navigator.clipboard && window.isSecureContext) {
+    if (navigator.clipboard && globalThis.isSecureContext) {
       navigator.clipboard.writeText(text).then(
         () => showToast((label || "Copied") + " copied to clipboard."),
         () => fallbackCopy(text, label)
@@ -658,11 +658,11 @@
       if (!state.bag.length) return showToast("Add at least one product to your bag first.");
       const ack = document.getElementById("bagAck");
       if (ack && !ack.checked) return showToast("Please confirm payment before delivery.");
-      window.open(waUrl(buildBagMessage()), "_blank", "noopener");
+      globalThis.open(waUrl(buildBagMessage()), "_blank", "noopener");
     });
     document.getElementById("bagSendEmail").addEventListener("click", () => {
       if (!state.bag.length) return showToast("Add at least one product to your bag first.");
-      window.location.href = mailtoUrl("Order Inquiry - " + BUSINESS.name, buildBagMessage());
+      globalThis.location.href = mailtoUrl("Order Inquiry - " + BUSINESS.name, buildBagMessage());
     });
 
     // Copy buttons
@@ -674,13 +674,13 @@
     document.getElementById("sendInquiryWa").addEventListener("click", () => {
       const data = readInquiryForm();
       if (!data) return;
-      window.open(waUrl(data.msg), "_blank", "noopener");
+      globalThis.open(waUrl(data.msg), "_blank", "noopener");
       showToast("Opening WhatsApp with your delivery inquiry...");
     });
     document.getElementById("sendInquiryEmail").addEventListener("click", () => {
       const data = readInquiryForm();
       if (!data) return;
-      window.location.href = mailtoUrl("Order & Delivery Inquiry from " + data.name, data.msg);
+      globalThis.location.href = mailtoUrl("Order & Delivery Inquiry from " + data.name, data.msg);
     });
     document.getElementById("copyInquiryBtn").addEventListener("click", () => {
       const data = readInquiryForm();
