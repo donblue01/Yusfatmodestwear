@@ -1,0 +1,28 @@
+{
+  "name": "my-node-app",
+  "version": "1.0.0",
+  "description": "A standard Node.js project build configuration",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "build": "esbuild src/index.js --bundle --platform=node --outfile=dist/index.js",
+    "start": "node dist/index.js",
+    "test": "jest",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "nodejs",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "eslint": "^9.0.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0"
+  }
+}
