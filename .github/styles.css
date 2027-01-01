@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-bg: #0e0d0b;
+  --color-surface: #171512;
+  --color-raised: #241f19;
+  --color-fg: #f3efe6;
+  --color-muted: #a39888;
+  --color-line: #3a332b;
+  --color-amber: #e6a23c;
+  --color-ink: #1a1308;
+  --color-up: #8fceb0;
+  --color-down: #e07a5f;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+  body {
+    min-height: 100vh;
+    font-family: var(--font-sans);
+    background: var(--color-bg);
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-amber);
+    outline-offset: 2px;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@keyframes tick-up {
+  from {
+    color: var(--color-up);
+  }
+  to {
+    color: var(--color-fg);
+  }
+}
+@keyframes tick-down {
+  from {
+    color: var(--color-down);
+  }
+  to {
+    color: var(--color-fg);
+  }
+}
+.tick-up {
+  animation: tick-up 700ms ease;
+}
+.tick-down {
+  animation: tick-down 700ms ease;
+}
+
+@keyframes live-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.live-dot {
+  animation: live-pulse 1.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tick-up,
+  .tick-down,
+  .live-dot {
+    animation: none;
+  }
+}
+
+.desk-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-areas:
+    "price"
+    "chart"
+    "pilot"
+    "book"
+    "grok"
+    "fills";
+}
+.desk-grid > * {
+  min-width: 0;
+}
+.area-price {
+  grid-area: price;
+}
+.area-chart {
+  grid-area: chart;
+}
+.area-pilot {
+  grid-area: pilot;
+}
+.area-book {
+  grid-area: book;
+}
+.area-grok {
+  grid-area: grok;
+}
+.area-fills {
+  grid-area: fills;
+}
+
+@media (min-width: 64rem) {
+  .desk-grid {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    grid-template-areas:
+      "price pilot"
+      "chart grok"
+      "book fills";
+  }
+}
