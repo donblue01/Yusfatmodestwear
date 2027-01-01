@@ -1,0 +1,344 @@
+﻿2026-12-31T22:04:09.3641210Z Current runner version: '2.338.2'
+2026-12-31T22:04:09.3664077Z ##[group]Runner Image Provisioner
+2026-12-31T22:04:09.3664840Z Hosted Compute Agent
+2026-12-31T22:04:09.3665371Z Version: 20261216.650
+2026-12-31T22:04:09.3666181Z Commit: 986ba954cf47196e0e30b8eb79190c7831863610
+2026-12-31T22:04:09.3666837Z Build Date: 2026-12-16T19:58:31Z
+2026-12-31T22:04:09.3667457Z Worker ID: {bb6c5f56-d679-4994-b5d8-9d5ce8a8514b}
+2026-12-31T22:04:09.3668064Z Region: westus2
+2026-12-31T22:04:09.3668547Z Cloud: Azure
+2026-12-31T22:04:09.3669051Z ##[endgroup]
+2026-12-31T22:04:09.3670243Z ##[group]Operating System
+2026-12-31T22:04:09.3670776Z Ubuntu
+2026-12-31T22:04:09.3671316Z 26.04.1
+2026-12-31T22:04:09.3671796Z LTS
+2026-12-31T22:04:09.3672324Z ##[endgroup]
+2026-12-31T22:04:09.3672838Z ##[group]Runner Image
+2026-12-31T22:04:09.3673432Z Image: ubuntu-26.04
+2026-12-31T22:04:09.3673975Z Version: 20261220.41.1
+2026-12-31T22:04:09.3675014Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261220.41/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-31T22:04:09.3676529Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261220.41
+2026-12-31T22:04:09.3677318Z ##[endgroup]
+2026-12-31T22:04:09.3678392Z ##[group]GITHUB_TOKEN Permissions
+2026-12-31T22:04:09.3680015Z Contents: read
+2026-12-31T22:04:09.3680615Z Metadata: read
+2026-12-31T22:04:09.3681145Z Pages: write
+2026-12-31T22:04:09.3681649Z ##[endgroup]
+2026-12-31T22:04:09.3683437Z Secret source: Actions
+2026-12-31T22:04:09.3684307Z Cache mode: read
+2026-12-31T22:04:09.3684949Z Prepare workflow directory
+2026-12-31T22:04:09.3957299Z Prepare all required actions
+2026-12-31T22:04:09.3998638Z Getting action download info
+2026-12-31T22:04:09.8502545Z Download action repository 'actions/checkout@v7.0.1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-31T22:04:09.9567234Z Download action repository 'actions/jekyll-build-pages@v1' (SHA:44a6e6beabd48582f863aeeb6cb2151cc1716697)
+2026-12-31T22:04:10.1771826Z Download action repository 'actions/upload-pages-artifact@v3' (SHA:56afc609e74202658d3ffba0e8f6dda462b719fa)
+2026-12-31T22:04:10.4287324Z Getting action download info
+2026-12-31T22:04:10.6680950Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+2026-12-31T22:04:10.9215959Z Complete job name: build
+2026-12-31T22:04:10.9762706Z ##[group]Pull down action image 'ghcr.io/actions/jekyll-build-pages:v1.0.13'
+2026-12-31T22:04:10.9804298Z ##[command]/usr/bin/docker pull ghcr.io/actions/jekyll-build-pages:v1.0.13
+2026-12-31T22:04:13.1869044Z v1.0.13: Pulling from actions/jekyll-build-pages
+2026-12-31T22:04:13.8013358Z 32b58fa44788: Pulling fs layer
+2026-12-31T22:04:13.8013780Z 2a328af1ca3a: Pulling fs layer
+2026-12-31T22:04:13.8014047Z cd9459784e3c: Pulling fs layer
+2026-12-31T22:04:13.8014299Z 165b60d1bb48: Pulling fs layer
+2026-12-31T22:04:13.8014542Z 26ea96c4c14c: Pulling fs layer
+2026-12-31T22:04:13.8014806Z efc2b5ad9eec: Pulling fs layer
+2026-12-31T22:04:13.8015082Z bd7e451dfea1: Pulling fs layer
+2026-12-31T22:04:13.8015447Z 590ab93c22d2: Pulling fs layer
+2026-12-31T22:04:13.8015899Z c209e9dadc51: Pulling fs layer
+2026-12-31T22:04:13.8016239Z a4925b5c711a: Pulling fs layer
+2026-12-31T22:04:13.9208439Z 2a328af1ca3a: Download complete
+2026-12-31T22:04:14.1204648Z 590ab93c22d2: Download complete
+2026-12-31T22:04:14.6201399Z cd9459784e3c: Download complete
+2026-12-31T22:04:14.9204403Z a4925b5c711a: Download complete
+2026-12-31T22:04:15.5203211Z 26ea96c4c14c: Download complete
+2026-12-31T22:04:15.5204456Z bd7e451dfea1: Download complete
+2026-12-31T22:04:15.5206746Z 165b60d1bb48: Download complete
+2026-12-31T22:04:15.5208801Z efc2b5ad9eec: Download complete
+2026-12-31T22:04:15.5212286Z 32b58fa44788: Download complete
+2026-12-31T22:04:15.5214490Z c209e9dadc51: Download complete
+2026-12-31T22:04:16.1300234Z efc2b5ad9eec: Pull complete
+2026-12-31T22:04:16.5210467Z 2a328af1ca3a: Pull complete
+2026-12-31T22:04:16.5278018Z 165b60d1bb48: Pull complete
+2026-12-31T22:04:17.0207721Z 590ab93c22d2: Pull complete
+2026-12-31T22:04:17.0282233Z 32b58fa44788: Pull complete
+2026-12-31T22:04:19.1249706Z 26ea96c4c14c: Pull complete
+2026-12-31T22:04:19.1289446Z bd7e451dfea1: Pull complete
+2026-12-31T22:04:20.1216115Z c209e9dadc51: Pull complete
+2026-12-31T22:04:20.2952437Z cd9459784e3c: Pull complete
+2026-12-31T22:04:20.2958347Z a4925b5c711a: Pull complete
+2026-12-31T22:04:20.2958790Z Digest: sha256:6791ebfd912185ed59bfb5fb102664fa872496b79f87ff8b9cfba292a7345041
+2026-12-31T22:04:20.2959250Z Status: Downloaded newer image for ghcr.io/actions/jekyll-build-pages:v1.0.13
+2026-12-31T22:04:20.2985064Z ghcr.io/actions/jekyll-build-pages:v1.0.13
+2026-12-31T22:04:20.3045530Z ##[endgroup]
+2026-12-31T22:04:20.3332721Z ##[group]Run actions/checkout@v7.0.1
+2026-12-31T22:04:20.3333210Z with:
+2026-12-31T22:04:20.3333394Z   ref: main
+2026-12-31T22:04:20.3333617Z   submodules: recursive
+2026-12-31T22:04:20.3333836Z   repository: donblue01/Yusfatmodestwear
+2026-12-31T22:04:20.3336091Z   token: ***
+2026-12-31T22:04:20.3336282Z   ssh-strict: true
+2026-12-31T22:04:20.3336489Z   ssh-user: git
+2026-12-31T22:04:20.3336683Z   persist-credentials: true
+2026-12-31T22:04:20.3336883Z   clean: true
+2026-12-31T22:04:20.3337073Z   sparse-checkout-cone-mode: true
+2026-12-31T22:04:20.3337299Z   fetch-depth: 1
+2026-12-31T22:04:20.3337475Z   fetch-tags: false
+2026-12-31T22:04:20.3337656Z   show-progress: true
+2026-12-31T22:04:20.3337832Z   lfs: false
+2026-12-31T22:04:20.3338008Z   set-safe-directory: true
+2026-12-31T22:04:20.3338245Z   allow-unsafe-pr-checkout: false
+2026-12-31T22:04:20.3338679Z ##[endgroup]
+2026-12-31T22:04:20.4172923Z Syncing repository: donblue01/Yusfatmodestwear
+2026-12-31T22:04:20.4174740Z ##[group]Getting Git version info
+2026-12-31T22:04:20.4175133Z Working directory is '/home/runner/work/Yusfatmodestwear/Yusfatmodestwear'
+2026-12-31T22:04:20.4175882Z [command]/usr/bin/git version
+2026-12-31T22:04:20.4196220Z git version 2.56.1
+2026-12-31T22:04:20.4214350Z ##[endgroup]
+2026-12-31T22:04:20.4226264Z Temporarily overriding HOME='/home/runner/work/_temp/8d38f6bf-9c47-4e20-9c3b-6d622b00af37' before making global git config changes
+2026-12-31T22:04:20.4233048Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-31T22:04:20.4233869Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Yusfatmodestwear/Yusfatmodestwear
+2026-12-31T22:04:20.4458717Z Deleting the contents of '/home/runner/work/Yusfatmodestwear/Yusfatmodestwear'
+2026-12-31T22:04:20.4460489Z ##[group]Determining repository object format
+2026-12-31T22:04:20.7332972Z ##[endgroup]
+2026-12-31T22:04:20.7333539Z ##[group]Initializing the repository
+2026-12-31T22:04:20.7340602Z [command]/usr/bin/git init /home/runner/work/Yusfatmodestwear/Yusfatmodestwear
+2026-12-31T22:04:20.8412038Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-31T22:04:20.8412537Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-31T22:04:20.8413133Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-31T22:04:20.8413494Z hint: call:
+2026-12-31T22:04:20.8413660Z hint:
+2026-12-31T22:04:20.8413946Z hint: 	git config --global init.defaultBranch <name>
+2026-12-31T22:04:20.8414268Z hint:
+2026-12-31T22:04:20.8414583Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-31T22:04:20.8414996Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-31T22:04:20.8415298Z hint:
+2026-12-31T22:04:20.8415484Z hint: 	git branch -m <name>
+2026-12-31T22:04:20.8415936Z hint:
+2026-12-31T22:04:20.8416360Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-31T22:04:20.8417730Z Initialized empty Git repository in /home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git/
+2026-12-31T22:04:20.8429585Z [command]/usr/bin/git remote add origin https://github.com/donblue01/Yusfatmodestwear
+2026-12-31T22:04:20.8522653Z ##[endgroup]
+2026-12-31T22:04:20.8523028Z ##[group]Disabling automatic garbage collection
+2026-12-31T22:04:20.8526441Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-31T22:04:20.8565244Z ##[endgroup]
+2026-12-31T22:04:20.8565949Z ##[group]Setting up auth
+2026-12-31T22:04:20.8566433Z Removing SSH command configuration
+2026-12-31T22:04:20.8571283Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-31T22:04:20.8611973Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-31T22:04:20.9258237Z Removing HTTP extra header
+2026-12-31T22:04:20.9263624Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-31T22:04:20.9298655Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-31T22:04:20.9542737Z Removing includeIf entries pointing to credentials config files
+2026-12-31T22:04:20.9548439Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-31T22:04:20.9583993Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-31T22:04:20.9839037Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-31T22:04:20.9878559Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git.path /home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:20.9912678Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:20.9947990Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:20.9981273Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:21.0012266Z ##[endgroup]
+2026-12-31T22:04:21.0012656Z ##[group]Fetching the repository
+2026-12-31T22:04:21.0019453Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +refs/heads/main*:refs/remotes/origin/main* +refs/tags/main*:refs/tags/main*
+2026-12-31T22:04:21.6757543Z From https://github.com/donblue01/Yusfatmodestwear
+2026-12-31T22:04:21.6758096Z  * [new branch]      main       -> origin/main
+2026-12-31T22:04:21.6762426Z ##[endgroup]
+2026-12-31T22:04:21.6763034Z ##[group]Determining the checkout info
+2026-12-31T22:04:21.6769541Z [command]/usr/bin/git branch --list --remote origin/main
+2026-12-31T22:04:21.6800183Z   origin/main
+2026-12-31T22:04:21.6803849Z ##[endgroup]
+2026-12-31T22:04:21.6807903Z [command]/usr/bin/git sparse-checkout disable
+2026-12-31T22:04:21.6860045Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-31T22:04:21.6894227Z ##[group]Checking out the ref
+2026-12-31T22:04:21.6897935Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-31T22:04:21.7032954Z Switched to a new branch 'main'
+2026-12-31T22:04:21.7037050Z branch 'main' set up to track 'origin/main'.
+2026-12-31T22:04:21.7042706Z ##[endgroup]
+2026-12-31T22:04:21.7043194Z ##[group]Setting up auth for fetching submodules
+2026-12-31T22:04:21.7049181Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-31T22:04:21.7099422Z [command]/usr/bin/git config --global include.path /home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:21.7139212Z [command]/usr/bin/git config --global --unset-all url.https://github.com/.insteadOf
+2026-12-31T22:04:21.7185033Z [command]/usr/bin/git config --global --add url.https://github.com/.insteadOf git@github.com:
+2026-12-31T22:04:21.7223700Z [command]/usr/bin/git config --global --add url.https://github.com/.insteadOf org-370942699@github.com:
+2026-12-31T22:04:21.7257875Z ##[endgroup]
+2026-12-31T22:04:21.7258254Z ##[group]Fetching submodules
+2026-12-31T22:04:21.7266463Z [command]/usr/bin/git submodule sync --recursive
+2026-12-31T22:04:21.7529017Z [command]/usr/bin/git -c protocol.version=2 submodule update --init --force --depth=1 --recursive
+2026-12-31T22:04:21.7796857Z [command]/usr/bin/git submodule foreach --recursive git config --local gc.auto 0
+2026-12-31T22:04:21.8052204Z ##[endgroup]
+2026-12-31T22:04:21.8052683Z ##[group]Persisting credentials for submodules
+2026-12-31T22:04:21.8057409Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'url\.https\:\/\/github\.com\/\.insteadOf' && git config --local --unset-all 'url.https://github.com/.insteadOf' || :"
+2026-12-31T22:04:21.8312149Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-31T22:04:21.8566610Z [command]/usr/bin/git submodule foreach --recursive git config --local --add 'url.https://github.com/.insteadOf' 'git@github.com:'
+2026-12-31T22:04:21.8885215Z [command]/usr/bin/git submodule foreach --recursive git config --local --add 'url.https://github.com/.insteadOf' 'org-370942699@github.com:'
+2026-12-31T22:04:21.9143573Z ##[endgroup]
+2026-12-31T22:04:21.9192595Z [command]/usr/bin/git log -1 --format=%H
+2026-12-31T22:04:21.9222499Z 3f50bb882c6a03085de064a1b2a671481a029cec
+2026-12-31T22:04:21.9422977Z ##[group]Run actions/jekyll-build-pages@v1
+2026-12-31T22:04:21.9423234Z with:
+2026-12-31T22:04:21.9423411Z   source: .
+2026-12-31T22:04:21.9423611Z   destination: ./_site
+2026-12-31T22:04:21.9423799Z   future: false
+2026-12-31T22:04:21.9424021Z   build_revision: 3f50bb882c6a03085de064a1b2a671481a029cec
+2026-12-31T22:04:21.9424280Z   verbose: true
+2026-12-31T22:04:21.9426375Z   token: ***
+2026-12-31T22:04:21.9426565Z ##[endgroup]
+2026-12-31T22:04:21.9509603Z ##[command]/usr/bin/docker run --name ghcrioactionsjekyllbuildpagesv1013_577bfd --label 22c78e --workdir /github/workspace --rm -e "INPUT_SOURCE" -e "INPUT_DESTINATION" -e "INPUT_FUTURE" -e "INPUT_BUILD_REVISION" -e "INPUT_VERBOSE" -e "INPUT_TOKEN" -e "HOME" -e "GITHUB_JOB" -e "GITHUB_REF" -e "GITHUB_SHA" -e "GITHUB_REPOSITORY" -e "GITHUB_REPOSITORY_OWNER" -e "GITHUB_REPOSITORY_OWNER_ID" -e "GITHUB_RUN_ID" -e "GITHUB_RUN_NUMBER" -e "GITHUB_RETENTION_DAYS" -e "GITHUB_RUN_ATTEMPT" -e "GITHUB_ACTOR_ID" -e "GITHUB_ACTOR" -e "GITHUB_WORKFLOW" -e "GITHUB_HEAD_REF" -e "GITHUB_BASE_REF" -e "GITHUB_EVENT_NAME" -e "GITHUB_SERVER_URL" -e "GITHUB_API_URL" -e "GITHUB_GRAPHQL_URL" -e "GITHUB_REF_NAME" -e "GITHUB_REF_PROTECTED" -e "GITHUB_REF_TYPE" -e "GITHUB_WORKFLOW_REF" -e "GITHUB_WORKFLOW_SHA" -e "GITHUB_REPOSITORY_ID" -e "GITHUB_TRIGGERING_ACTOR" -e "GITHUB_WORKSPACE" -e "GITHUB_ACTION" -e "GITHUB_EVENT_PATH" -e "GITHUB_ACTION_REPOSITORY" -e "GITHUB_ACTION_REF" -e "GITHUB_PATH" -e "GITHUB_ENV" -e "GITHUB_STEP_SUMMARY" -e "GITHUB_STATE" -e "GITHUB_OUTPUT" -e "GITHUB_ARTIFACTS" -e "GITHUB_ARTIFACTS_LIST" -e "RUNNER_OS" -e "RUNNER_ARCH" -e "RUNNER_NAME" -e "RUNNER_ENVIRONMENT" -e "RUNNER_TOOL_CACHE" -e "RUNNER_TEMP" -e "RUNNER_WORKSPACE" -e "ACTIONS_RUNTIME_URL" -e "ACTIONS_RUNTIME_TOKEN" -e "ACTIONS_CACHE_URL" -e "ACTIONS_ID_TOKEN_REQUEST_URL" -e "ACTIONS_ID_TOKEN_REQUEST_TOKEN" -e "ACTIONS_RESULTS_URL" -e "ACTIONS_CACHE_MODE" -e "ACTIONS_ORCHESTRATION_ID" -e GITHUB_ACTIONS=true -e CI=true -v "/var/run/docker.sock":"/var/run/docker.sock" -v "/home/runner/work/_temp":"/github/runner_temp" -v "/home/runner/work/_temp/_github_home":"/github/home" -v "/home/runner/work/_temp/_github_workflow":"/github/workflow" -v "/home/runner/work/_temp/_runner_file_commands":"/github/file_commands" -v "/home/runner/work/Yusfatmodestwear/Yusfatmodestwear":"/github/workspace" ghcr.io/actions/jekyll-build-pages:v1.0.13
+2026-12-31T22:04:28.1504444Z [33mConfiguration file: none[0m
+2026-12-31T22:04:28.2522047Z To use retry middleware with Faraday v2.0+, install `faraday-retry` gem
+2026-12-31T22:04:30.0105007Z   Logging at level: debug
+2026-12-31T22:04:30.0105656Z       GitHub Pages: github-pages v232
+2026-12-31T22:04:30.0106878Z       GitHub Pages: jekyll v3.10.0
+2026-12-31T22:04:30.0107252Z              Theme: jekyll-theme-primer
+2026-12-31T22:04:30.0107700Z       Theme source: /usr/local/bundle/gems/jekyll-theme-primer-0.6.0
+2026-12-31T22:04:30.0108192Z          Requiring: jekyll-github-metadata
+2026-12-31T22:04:30.0108526Z          Requiring: jekyll-seo-tag
+2026-12-31T22:04:30.0108779Z          Requiring: jekyll-coffeescript
+2026-12-31T22:04:30.0109050Z          Requiring: jekyll-commonmark-ghpages
+2026-12-31T22:04:30.0109309Z          Requiring: jekyll-gist
+2026-12-31T22:04:30.0109529Z          Requiring: jekyll-github-metadata
+2026-12-31T22:04:30.0109761Z          Requiring: jekyll-paginate
+2026-12-31T22:04:30.0109987Z          Requiring: jekyll-relative-links
+2026-12-31T22:04:30.0110241Z          Requiring: jekyll-optional-front-matter
+2026-12-31T22:04:30.0110489Z          Requiring: jekyll-readme-index
+2026-12-31T22:04:30.0110721Z          Requiring: jekyll-default-layout
+2026-12-31T22:04:30.0110969Z          Requiring: jekyll-titles-from-headings
+2026-12-31T22:04:30.0111210Z    GitHub Metadata: Initializing...
+2026-12-31T22:04:30.0111430Z             Source: /github/workspace/.
+2026-12-31T22:04:30.0111668Z        Destination: /github/workspace/./_site
+2026-12-31T22:04:30.0111953Z  Incremental build: disabled. Enable with --incremental
+2026-12-31T22:04:30.0126882Z       Generating... 
+2026-12-31T22:04:30.0130756Z         Generating: JekyllOptionalFrontMatter::Generator finished in 0.000185023 seconds.
+2026-12-31T22:04:30.0131356Z         Generating: JekyllReadmeIndex::Generator finished in 0.001289653 seconds.
+2026-12-31T22:04:30.0131857Z         Generating: Jekyll::Paginate::Pagination finished in 7.28e-06 seconds.
+2026-12-31T22:04:30.0132282Z         Generating: JekyllRelativeLinks::Generator finished in 5.6243e-05 seconds.
+2026-12-31T22:04:30.0132768Z         Generating: JekyllDefaultLayout::Generator finished in 5.472e-05 seconds.
+2026-12-31T22:04:30.0133092Z          Requiring: kramdown-parser-gfm
+2026-12-31T22:04:30.0133526Z         Generating: JekyllTitlesFromHeadings::Generator finished in 0.007063983 seconds.
+2026-12-31T22:04:30.0133876Z          Rendering: assets/css/style.scss
+2026-12-31T22:04:30.0134164Z   Pre-Render Hooks: assets/css/style.scss
+2026-12-31T22:04:30.0134435Z   Rendering Markup: assets/css/style.scss
+2026-12-31T22:04:30.0134672Z          Rendering: DESCRIPTION.md
+2026-12-31T22:04:30.0134957Z   Pre-Render Hooks: DESCRIPTION.md
+2026-12-31T22:04:30.0135212Z   Rendering Markup: DESCRIPTION.md
+2026-12-31T22:04:30.0135429Z   Rendering Layout: DESCRIPTION.md
+2026-12-31T22:04:30.0135653Z      Layout source: theme
+2026-12-31T22:04:30.0136174Z    GitHub Metadata: Generating for donblue01/Yusfatmodestwear
+2026-12-31T22:04:30.0136738Z    GitHub Metadata: Calling @client.repository("donblue01/Yusfatmodestwear", {:accept=>"application/vnd.github.drax-preview+json"})
+2026-12-31T22:04:30.0137363Z    GitHub Metadata: Calling @client.pages("donblue01/Yusfatmodestwear", {})
+2026-12-31T22:04:30.0137817Z            Writing: /github/workspace/_site/assets/css/style.css
+2026-12-31T22:04:30.0138124Z            Writing: /github/workspace/_site/DESCRIPTION.html
+2026-12-31T22:04:30.0138467Z                     done in 1.493 seconds.
+2026-12-31T22:04:30.0138737Z  Auto-regeneration: disabled. Use --watch to enable.
+2026-12-31T22:04:30.1728105Z ##[group]Run actions/upload-pages-artifact@v3
+2026-12-31T22:04:30.1728378Z with:
+2026-12-31T22:04:30.1728556Z   path: ./_site
+2026-12-31T22:04:30.1728741Z   name: github-pages
+2026-12-31T22:04:30.1729119Z   retention-days: 1
+2026-12-31T22:04:30.1729297Z ##[endgroup]
+2026-12-31T22:04:30.1788327Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run]
+2026-12-31T22:04:30.1833474Z ##[group]Run echo ::group::Archive artifact
+2026-12-31T22:04:30.1833819Z [36;1mecho ::group::Archive artifact[0m
+2026-12-31T22:04:30.1834053Z [36;1mtar \[0m
+2026-12-31T22:04:30.1834266Z [36;1m  --dereference --hard-dereference \[0m
+2026-12-31T22:04:30.1834543Z [36;1m  --directory "$INPUT_PATH" \[0m
+2026-12-31T22:04:30.1834799Z [36;1m  -cvf "$RUNNER_TEMP/artifact.tar" \[0m
+2026-12-31T22:04:30.1835034Z [36;1m  --exclude=.git \[0m
+2026-12-31T22:04:30.1835235Z [36;1m  --exclude=.github \[0m
+2026-12-31T22:04:30.1835438Z [36;1m  .[0m
+2026-12-31T22:04:30.1835664Z [36;1mecho ::endgroup::[0m
+2026-12-31T22:04:30.1864059Z shell: /usr/bin/sh -e {0}
+2026-12-31T22:04:30.1864300Z env:
+2026-12-31T22:04:30.1864484Z   INPUT_PATH: ./_site
+2026-12-31T22:04:30.1864679Z ##[endgroup]
+2026-12-31T22:04:30.1923303Z ##[group]Archive artifact
+2026-12-31T22:04:30.1936028Z ./
+2026-12-31T22:04:30.1936309Z ./DESCRIPTION.html
+2026-12-31T22:04:30.1936583Z ./index.html
+2026-12-31T22:04:30.1936853Z ./womens-abaya-ombre-hijab.jpg
+2026-12-31T22:04:30.1937576Z ./styles.css
+2026-12-31T22:04:30.1937890Z ./app_test.js
+2026-12-31T22:04:30.1938139Z ./app.js
+2026-12-31T22:04:30.1938707Z ./mens-cap-navy-gold-23.jpg
+2026-12-31T22:04:30.1940505Z ./womens-abaya-teal-1460.jpg
+2026-12-31T22:04:30.1941954Z ./logo.jpg
+2026-12-31T22:04:30.1945374Z ./mens-cap-geometric-22-5.jpg
+2026-12-31T22:04:30.1947051Z ./DESCRIPTION.md
+2026-12-31T22:04:30.1947319Z ./assets/
+2026-12-31T22:04:30.1947548Z ./assets/css/
+2026-12-31T22:04:30.1947795Z ./assets/css/style.css
+2026-12-31T22:04:30.1948625Z ./mens-jalabia-emerald-58xl.jpg
+2026-12-31T22:04:30.1951920Z ./mens-jalabia-olive-62xl.jpg
+2026-12-31T22:04:30.1954254Z ./womens-abaya-emerald-124.jpg
+2026-12-31T22:04:30.1955995Z ./mens-jalabia-teal-60xl.jpg
+2026-12-31T22:04:30.1958370Z ./vercel.json
+2026-12-31T22:04:30.1958680Z ./mens-jalabia-emerald-satin.jpg
+2026-12-31T22:04:30.1960181Z ./mens-jalabia-forest-chain.jpg
+2026-12-31T22:04:30.1961426Z ./README.md
+2026-12-31T22:04:30.1964517Z ##[endgroup]
+2026-12-31T22:04:30.1979545Z ##[end-action id=__actions_upload-pages-artifact.__run;outcome=success;conclusion=success;duration_ms=19]
+2026-12-31T22:04:30.1983214Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_2]
+2026-12-31T22:04:30.1988366Z ##[end-action id=__actions_upload-pages-artifact.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-31T22:04:30.1990653Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_3]
+2026-12-31T22:04:30.1993488Z ##[end-action id=__actions_upload-pages-artifact.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+2026-12-31T22:04:30.1995040Z ##[start-action display=Upload artifact;id=__actions_upload-pages-artifact.upload-artifact]
+2026-12-31T22:04:30.2043862Z ##[group]Run actions/upload-artifact@v4
+2026-12-31T22:04:30.2044132Z with:
+2026-12-31T22:04:30.2044311Z   name: github-pages
+2026-12-31T22:04:30.2044535Z   path: /home/runner/work/_temp/artifact.tar
+2026-12-31T22:04:30.2044778Z   retention-days: 1
+2026-12-31T22:04:30.2044966Z   if-no-files-found: error
+2026-12-31T22:04:30.2045170Z   compression-level: 6
+2026-12-31T22:04:30.2045361Z   overwrite: false
+2026-12-31T22:04:30.2045557Z   include-hidden-files: false
+2026-12-31T22:04:30.2045920Z ##[endgroup]
+2026-12-31T22:04:30.3456393Z (node:2990) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-31T22:04:30.3456976Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-31T22:04:30.3497107Z With the provided path, there will be 1 file uploaded
+2026-12-31T22:04:30.3517208Z Artifact name is valid!
+2026-12-31T22:04:30.3517845Z Root directory input is valid!
+2026-12-31T22:04:30.7257219Z Beginning upload of artifact content to blob storage
+2026-12-31T22:04:30.8124745Z (node:2990) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-31T22:04:31.5530083Z Uploaded bytes 2616018
+2026-12-31T22:04:31.6238627Z Finished uploading artifact content to blob storage!
+2026-12-31T22:04:31.6239315Z SHA256 digest of uploaded artifact zip is c7db2eb1cec3a0fd3539225a210a485f211d046bd3dbfbc3f77532f47f7d86e3
+2026-12-31T22:04:31.6240076Z Finalizing artifact upload
+2026-12-31T22:04:32.0215673Z Artifact github-pages.zip successfully finalized. Artifact ID 18362627598
+2026-12-31T22:04:32.0217754Z Artifact github-pages has been successfully uploaded! Final size is 2616018 bytes. Artifact ID is 18362627598
+2026-12-31T22:04:32.0223233Z Artifact download URL: https://github.com/donblue01/Yusfatmodestwear/actions/runs/53045546404/artifacts/18362627598
+2026-12-31T22:04:32.0344313Z ##[end-action id=__actions_upload-pages-artifact.upload-artifact;outcome=success;conclusion=success;duration_ms=1834]
+2026-12-31T22:04:32.0462404Z Post job cleanup.
+2026-12-31T22:04:32.1212590Z [command]/usr/bin/git version
+2026-12-31T22:04:32.1256451Z git version 2.56.1
+2026-12-31T22:04:32.1290454Z Temporarily overriding HOME='/home/runner/work/_temp/f4a3dc8b-ea32-491d-acdc-1106ac3db931' before making global git config changes
+2026-12-31T22:04:32.1291309Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-31T22:04:32.1296641Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/Yusfatmodestwear/Yusfatmodestwear
+2026-12-31T22:04:32.1332646Z Removing SSH command configuration
+2026-12-31T22:04:32.1339259Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-31T22:04:32.1405258Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-31T22:04:32.1690902Z Removing HTTP extra header
+2026-12-31T22:04:32.1696143Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-31T22:04:32.1733743Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-31T22:04:32.2028494Z Removing includeIf entries pointing to credentials config files
+2026-12-31T22:04:32.2034220Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-31T22:04:32.2060485Z includeif.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git.path
+2026-12-31T22:04:32.2061267Z includeif.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git/worktrees/*.path
+2026-12-31T22:04:32.2061902Z includeif.gitdir:/github/workspace/.git.path
+2026-12-31T22:04:32.2062359Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-31T22:04:32.2069148Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git.path
+2026-12-31T22:04:32.2092174Z /home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:32.2101913Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-8c7da601\-b199\-4106\-ac54\-8100447734c2\.config
+2026-12-31T22:04:32.2142082Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git/worktrees/*.path
+2026-12-31T22:04:32.2169872Z /home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:32.2179537Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/Yusfatmodestwear/Yusfatmodestwear/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-8c7da601\-b199\-4106\-ac54\-8100447734c2\.config
+2026-12-31T22:04:32.2213669Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-31T22:04:32.2236985Z /github/runner_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:32.2244353Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-8c7da601\-b199\-4106\-ac54\-8100447734c2\.config
+2026-12-31T22:04:32.2278252Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-31T22:04:32.2300669Z /github/runner_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config
+2026-12-31T22:04:32.2306881Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-8c7da601\-b199\-4106\-ac54\-8100447734c2\.config
+2026-12-31T22:04:32.2341536Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-31T22:04:32.2604613Z Removing credentials config '/home/runner/work/_temp/git-credentials-8c7da601-b199-4106-ac54-8100447734c2.config'
+2026-12-31T22:04:32.2760582Z Cleaning up orphan processes
+2026-12-31T22:04:32.3144289Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

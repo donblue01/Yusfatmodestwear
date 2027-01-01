@@ -1,0 +1,22 @@
+﻿2026-12-31T22:04:39.0114760Z ##[group]Run actions/deploy-pages@v5
+2026-12-31T22:04:39.0115268Z with:
+2026-12-31T22:04:39.0117372Z   token: ***
+2026-12-31T22:04:39.0117657Z   timeout: 600000
+2026-12-31T22:04:39.0117920Z   error_count: 10
+2026-12-31T22:04:39.0118188Z   reporting_interval: 5000
+2026-12-31T22:04:39.0118497Z   artifact_name: github-pages
+2026-12-31T22:04:39.0118800Z   preview: false
+2026-12-31T22:04:39.0119268Z ##[endgroup]
+2026-12-31T22:04:39.1633908Z (node:2535) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-31T22:04:39.1649984Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-31T22:04:39.3317770Z Fetching artifact metadata for "github-pages" in this workflow run
+2026-12-31T22:04:39.5146219Z Found 1 artifact(s)
+2026-12-31T22:04:39.5160244Z Creating Pages deployment with payload:
+2026-12-31T22:04:39.5160897Z {
+2026-12-31T22:04:39.5161329Z 	"artifact_id": 18362627598,
+2026-12-31T22:04:39.5161959Z 	"pages_build_version": "3f50bb882c6a03085de064a1b2a671481a029cec",
+2026-12-31T22:04:39.5205449Z 	"oidc_token": "***"
+2026-12-31T22:04:39.5206040Z }
+2026-12-31T22:04:40.0917233Z Created deployment for 3f50bb882c6a03085de064a1b2a671481a029cec, ID: 3f50bb882c6a03085de064a1b2a671481a029cec
+2026-12-31T22:04:44.3844684Z Getting Pages deployment status...
+2026-12-31T22:04:44.5742909Z Reported success!

@@ -1,0 +1,58 @@
+﻿2026-12-31T22:04:38.1221194Z Current runner version: '2.338.2'
+2026-12-31T22:04:38.1240757Z ##[group]Runner Image Provisioner
+2026-12-31T22:04:38.1241394Z Hosted Compute Agent
+2026-12-31T22:04:38.1241766Z Version: 20261216.650
+2026-12-31T22:04:38.1242162Z Commit: 986ba954cf47196e0e30b8eb79190c7831863610
+2026-12-31T22:04:38.1242701Z Build Date: 2026-12-16T19:58:31Z
+2026-12-31T22:04:38.1243128Z Worker ID: {22a43721-c076-4284-a276-245fe156dd65}
+2026-12-31T22:04:38.1243588Z Region: centralus
+2026-12-31T22:04:38.1243955Z Cloud: Azure
+2026-12-31T22:04:38.1244304Z ##[endgroup]
+2026-12-31T22:04:38.1245202Z ##[group]Operating System
+2026-12-31T22:04:38.1245582Z Ubuntu
+2026-12-31T22:04:38.1245954Z 26.04.1
+2026-12-31T22:04:38.1246294Z LTS
+2026-12-31T22:04:38.1246625Z ##[endgroup]
+2026-12-31T22:04:38.1247034Z ##[group]Runner Image
+2026-12-31T22:04:38.1247417Z Image: ubuntu-26.04
+2026-12-31T22:04:38.1247766Z Version: 20261220.41.1
+2026-12-31T22:04:38.1248612Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261220.41/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-31T22:04:38.1249822Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261220.41
+2026-12-31T22:04:38.1250410Z ##[endgroup]
+2026-12-31T22:04:38.1251202Z ##[group]GITHUB_TOKEN Permissions
+2026-12-31T22:04:38.1252481Z Contents: read
+2026-12-31T22:04:38.1252872Z Metadata: read
+2026-12-31T22:04:38.1253322Z Pages: write
+2026-12-31T22:04:38.1253673Z ##[endgroup]
+2026-12-31T22:04:38.1255133Z Secret source: Actions
+2026-12-31T22:04:38.1255801Z Cache mode: read
+2026-12-31T22:04:38.1256532Z Prepare workflow directory
+2026-12-31T22:04:38.1519954Z Prepare all required actions
+2026-12-31T22:04:38.1552482Z Getting action download info
+2026-12-31T22:04:38.4525347Z Download action repository 'actions/deploy-pages@v5' (SHA:368f82528645a54fb793d4d04e342629a3f51346)
+2026-12-31T22:04:38.9480183Z Complete job name: deploy
+2026-12-31T22:04:39.0114798Z ##[group]Run actions/deploy-pages@v5
+2026-12-31T22:04:39.0115271Z with:
+2026-12-31T22:04:39.0117374Z   token: ***
+2026-12-31T22:04:39.0117659Z   timeout: 600000
+2026-12-31T22:04:39.0117922Z   error_count: 10
+2026-12-31T22:04:39.0118197Z   reporting_interval: 5000
+2026-12-31T22:04:39.0118500Z   artifact_name: github-pages
+2026-12-31T22:04:39.0118802Z   preview: false
+2026-12-31T22:04:39.0119270Z ##[endgroup]
+2026-12-31T22:04:39.1633991Z (node:2535) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-31T22:04:39.1650015Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-31T22:04:39.3317815Z Fetching artifact metadata for "github-pages" in this workflow run
+2026-12-31T22:04:39.5146320Z Found 1 artifact(s)
+2026-12-31T22:04:39.5160269Z Creating Pages deployment with payload:
+2026-12-31T22:04:39.5160901Z {
+2026-12-31T22:04:39.5161333Z 	"artifact_id": 18362627598,
+2026-12-31T22:04:39.5162086Z 	"pages_build_version": "3f50bb882c6a03085de064a1b2a671481a029cec",
+2026-12-31T22:04:39.5205473Z 	"oidc_token": "***"
+2026-12-31T22:04:39.5206045Z }
+2026-12-31T22:04:40.0917366Z Created deployment for 3f50bb882c6a03085de064a1b2a671481a029cec, ID: 3f50bb882c6a03085de064a1b2a671481a029cec
+2026-12-31T22:04:44.3844829Z Getting Pages deployment status...
+2026-12-31T22:04:44.5743026Z Reported success!
+2026-12-31T22:04:44.5975362Z Evaluate and set environment url
+2026-12-31T22:04:44.5979400Z Evaluated environment url: https://donblue01.github.io/Yusfatmodestwear/
+2026-12-31T22:04:44.5980062Z Cleaning up orphan processes
