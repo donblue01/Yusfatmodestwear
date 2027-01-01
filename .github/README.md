@@ -1,6 +1,6 @@
-# Yusfat Modest Wears — Business Website Repository
+# Yusfat Modest Wears — Business Website 
 
-A complete, ready-to-deploy website repository for **Yusfat Modest Wears**, based in **Ilorin, Kwara State, Nigeria**, offering **nationwide delivery across Nigeria**, **payment before delivery**, and **24/7 chat support**.
+A  website for **Yusfat Modest Wears**, based in **Ilorin, Kwara State, Nigeria**, offering **nationwide delivery across Nigeria**, **payment before delivery**, and **24/7 chat support**.
 
 ## Store Description
 
